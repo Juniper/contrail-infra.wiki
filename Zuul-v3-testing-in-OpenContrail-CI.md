@@ -1,3 +1,7 @@
+See [[Frequently Asked Questions|OpenContrail CI FAQ]].
+
+***
+
 December 1st, 2017 update: the Zuul v3 CI system became voting. And the unittest jobs got moved to it from Zuul v2. All changes for the master branches of all projects require "Verified +1" vote from both Zuul v2 and Zuul v3. Projects that do not run unittest jobs get an instant "Verified +1" from Zuul v3.
 
 ***
