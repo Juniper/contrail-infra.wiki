@@ -1,5 +1,3 @@
-# OpenContrail CI FAQ
-
 **I saw a comment from “Zuul v3 CI” user. What is it?**
 
 The Zuul v3 CI user reports results from jobs executed on a new version of the OpenContrail CI stack. Zuul v3 is currently running unittests on the master branch for all the main projects, while the systests (integration tests) are ran on Jenkins. For a change to be fully verified, it needs a +1 vote from both CI systems - only this means that both unittests and systests completed successfully. This dual-voting setup can be considered temporary, as we plan to retire Jenkins mainline jobs entirely after finishing new Zuul v3 systest jobs.
