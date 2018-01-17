@@ -5,7 +5,7 @@ If a project associated with a job is not listed [zuul/main.yaml](https://github
 
 Applying changes to `main.yaml` requires re-running puppet-agent on Zuul node and reloading `zuul-scheduler` for changes to take effect.
 ## Adding a job
-Now it’s necessary to create the required zuul configuration objects: project and job inside the [zuul.d](https://github.com/Juniper/contrail-project-config/tree/master/zuul.d) directory. Project should list the job name under the correct pipeline name (usually “check”). A minimal job stanza contains only a name, it will inherit all the params from the base job.
+Now it’s necessary to create the required zuul configuration objects: project and job inside the [zuul.d](https://github.com/Juniper/contrail-project-config/tree/master/zuul.d) directory. Project should list the job name under the correct pipeline name (usually `check`). A minimal job stanza contains only a name and it will inherit all the params from the base job.
 
 Changes in the `zuul.d` directory require a reload of the zuul-scheduler service.
 
