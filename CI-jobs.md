@@ -14,8 +14,8 @@ We now have to create the ansible scripts that the job will execute: a playbook 
 
 The playbook references one or more roles located in the `roles` directory, so the playbook listed below will execute the tasks from `roles/my-role/tasks/main.yaml`.
 
-`- host: ubuntu-xenial-builder
-  roles: my-role`
+```- host: ubuntu-xenial-builder
+  roles: my-role```
 
 The `host` value references the node label from the job definition in `zuul.d`.
 Changes in the ansible definitions (playbooks and roles) are automatically picked up by the zuul-executor, so there is no need to perform additional actions. If you want to see some examples, take a look [here](https://github.com/openstack-infra/zuul-jobs/tree/master/roles). 
