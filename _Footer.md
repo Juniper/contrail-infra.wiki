@@ -1,1 +1,1 @@
-If you have any questions, please feel free to drop by on #ci channel on [Slack](opencontrail.slack.com).
+If you have any questions, please feel free to drop by on #ci channel on [Slack](http://opencontrail.slack.com).
