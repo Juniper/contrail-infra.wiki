@@ -20,5 +20,8 @@ The playbook references one or more roles located in the `roles` directory, so t
 ```
 
 The `host` value references the node label from the job definition in `zuul.d`.
-Changes in the ansible definitions (playbooks and roles) are automatically picked up by the zuul-executor, so there is no need to perform additional actions. If you want to see some examples, take a look [here](https://github.com/openstack-infra/zuul-jobs/tree/master/roles). 
+Changes in the ansible definitions (playbooks and roles) are automatically picked up by the zuul-executor, so there is no need to perform additional actions. 
+
+## External links
+For a detailed guide on Zuul's structure, please refer to https://docs.openstack.org/infra/zuul/feature/zuulv3/user/config.html. If you want to see some examples, take a look [here](https://github.com/openstack-infra/zuul-jobs/tree/master/roles).
 
